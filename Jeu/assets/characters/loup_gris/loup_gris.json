@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "3a5d8d33-ed56-43d6-a6ba-c4994a3b9003",
+    "name": "Idle",
+    "prompt": "grey forest wolf, lean and wild, thick shaggy fur with darker back,\nglowing yellow eyes, faint purple glow in its fur markings, bared fangs,\nmenacing but not gory, fantasy RPG enemy, cozy RPG style, soft shading",
+    "size": {
+      "width": 40,
+      "height": 40
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "grey_forest_wolf_lean_an-Idle.png",
+    "cell_size": {
+      "width": 40,
+      "height": 40
+    },
+    "sheet_size": {
+      "width": 320,
+      "height": 40
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-12T10:22:51.011646+00:00"
+}

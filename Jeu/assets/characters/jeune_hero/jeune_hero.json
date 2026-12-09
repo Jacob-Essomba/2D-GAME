@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "be5ab63f-9a16-437e-b963-b84bd79e0fd1",
+    "name": "Idle",
+    "prompt": "young fantasy adventurer hero, brave and friendly face, messy chestnut hair,\ndeep blue hooded traveler's cloak, red scarf, brown leather tunic with a belt\nand small pouches, light leather shoulder armor, fingerless gloves, sturdy\nbrown boots, steel sword with golden guard on his back, chibi proportions,\ncozy fantasy RPG style, clean dark outline, soft shading, vibrant colors",
+    "size": {
+      "width": 32,
+      "height": 32
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "young_fantasy_adventurer-Idle.png",
+    "cell_size": {
+      "width": 32,
+      "height": 32
+    },
+    "sheet_size": {
+      "width": 256,
+      "height": 32
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-10T16:14:58.554109+00:00"
+}

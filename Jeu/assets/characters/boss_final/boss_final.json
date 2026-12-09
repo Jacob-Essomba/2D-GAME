@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "9d775e6b-74ef-40b9-aa2e-4227cadf8538",
+    "name": "Idle",
+    "prompt": "huge ancient forest beast, final boss, massive hunched body covered in dark\npurple fur, twisted wooden antlers like dead branches with glowing violet moss,\ntwo glowing yellow eyes, wide mouth with sharp fangs, thick bark-like armor\nplates on shoulders and back, long claws, thorny vines wrapped around its legs,\nfaint purple mist around its feet, menacing but not gory, fantasy RPG boss,\nchibi-friendly proportions, clean dark outline, soft shading, vibrant colors",
+    "size": {
+      "width": 64,
+      "height": 64
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "huge_ancient_forest_beas-Idle.png",
+    "cell_size": {
+      "width": 64,
+      "height": 64
+    },
+    "sheet_size": {
+      "width": 512,
+      "height": 64
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-10T16:15:16.961849+00:00"
+}

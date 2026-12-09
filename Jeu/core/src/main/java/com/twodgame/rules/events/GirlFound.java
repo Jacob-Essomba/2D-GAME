@@ -1,0 +1,4 @@
+package com.twodgame.rules.events;
+
+public final class GirlFound extends GameEvent {
+}

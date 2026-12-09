@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "dd27f42e-0153-4eb7-956c-17ba84b5d113",
+    "name": "Idle",
+    "prompt": "will-o'-the-wisp forest spirit, small floating ball of pale violet and blue\nflame, bright yellow glowing core with two little eyes, wispy flame tail,\nsparkles around it, mysterious and eerie, fantasy RPG enemy, soft glow",
+    "size": {
+      "width": 24,
+      "height": 24
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "will-o_-the-wisp_forest-Idle.png",
+    "cell_size": {
+      "width": 24,
+      "height": 24
+    },
+    "sheet_size": {
+      "width": 192,
+      "height": 24
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-12T13:17:37.076992+00:00"
+}

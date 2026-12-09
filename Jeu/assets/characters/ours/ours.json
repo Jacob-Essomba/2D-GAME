@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "8c12bba7-c797-4226-96e0-0b3b4b471a10",
+    "name": "Idle",
+    "prompt": "Big brown bear, top-down 3/4 view, dark fantasy forest creature, thick fur with a few glowing purple marks, heavy and powerful, pixel art, same style as a dark grey wolf with purple accents, transparent background",
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "Big_brown_bear_top-down-Idle.png",
+    "cell_size": {
+      "width": 48,
+      "height": 48
+    },
+    "sheet_size": {
+      "width": 384,
+      "height": 48
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-19T09:55:38.046028+00:00"
+}

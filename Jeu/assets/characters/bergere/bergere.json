@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "126f3abc-00d3-42bf-9fec-55944e4ca02e",
+    "name": "Idle",
+    "prompt": "young kind shepherdess, mother, warm gentle face, long chestnut brown hair\nin a loose braid, white headscarf, green wool dress with rolled sleeves,\nbeige linen apron with a small pouch, brown leather boots, wooden shepherd's\ncrook in one hand, small glass potion bottle with glowing pink liquid tied\nto her belt, chibi proportions, cozy fantasy RPG style, soft shading,\nvibrant colors",
+    "size": {
+      "width": 32,
+      "height": 32
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "young_kind_shepherdess_m-Idle.png",
+    "cell_size": {
+      "width": 32,
+      "height": 32
+    },
+    "sheet_size": {
+      "width": 256,
+      "height": 32
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-10T16:14:46.788579+00:00"
+}

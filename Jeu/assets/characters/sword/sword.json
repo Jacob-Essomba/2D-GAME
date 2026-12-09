@@ -1,0 +1,38 @@
+{
+  "object": {
+    "id": "7db2fbad-7045-45a1-b5a6-d14d00d8fba6",
+    "name": "base",
+    "prompt": "Pixel art game item, top-down RPG view. A short medieval sword standing\nvertically, blade pointing down as if stuck in the ground, only the sword,\nno stump, no ground, no grass. Steel blade with light blue highlights,\ngolden crossguard, brown leather grip, small golden pommel.\nClean readable silhouette, selective dark outline, transparent background.",
+    "size": {
+      "width": 256,
+      "height": 256
+    },
+    "directions": 1,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "Pixel_art_game_item_top-down.png",
+    "cell_size": {
+      "width": 256,
+      "height": 256
+    },
+    "sheet_size": {
+      "width": 256,
+      "height": 256
+    },
+    "columns": 1,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 1,
+        "directions": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-16T10:54:05.582104+00:00"
+}

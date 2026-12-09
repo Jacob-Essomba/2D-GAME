@@ -1,0 +1,45 @@
+{
+  "character": {
+    "id": "45c2b88a-2c7e-470d-9439-f560601ee5c0",
+    "name": "Idle",
+    "prompt": "little girl about 7 years old, small and cute, round face with rosy cheeks,\nbig curious eyes, chestnut brown hair in two pigtails tied with red ribbons,\nlilac dress with a white collar, small beige apron, brown shoes, little\nwildflower bouquet in one hand, chibi proportions, cozy fantasy RPG style,\nsoft shading, vibrant colors",
+    "size": {
+      "width": 24,
+      "height": 24
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "little_girl_about_7_year-Idle.png",
+    "cell_size": {
+      "width": 24,
+      "height": 24
+    },
+    "sheet_size": {
+      "width": 192,
+      "height": 24
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-11-12T09:57:13.213029+00:00"
+}
